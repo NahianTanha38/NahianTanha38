@@ -21,9 +21,7 @@
 <br/>
 
 <div align="left">
-  <a href="https://instagram.com/nahian.tanha/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&style=for-the-badge" height="35" />
-  </a>
+
 
   <a href="mailto:tanhanahian38@gmail.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=8000FF&logoColor=white&style=for-the-badge" height="35" />
